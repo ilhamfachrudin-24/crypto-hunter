@@ -733,3 +733,55 @@ grid-template-columns:1fr;
 
 
 }
+
+/* Particle System */
+
+.particle{
+
+position:absolute;
+
+width:5px;
+
+height:5px;
+
+background:#00e5ff;
+
+border-radius:50%;
+
+box-shadow:
+
+0 0 15px #00e5ff;
+
+animation:
+
+particleMove linear infinite;
+
+}
+
+
+@keyframes particleMove{
+
+
+0%{
+
+transform:
+translateY(0)
+scale(1);
+
+opacity:1;
+
+}
+
+
+100%{
+
+transform:
+translateY(-200px)
+scale(0);
+
+opacity:0;
+
+}
+
+
+}
