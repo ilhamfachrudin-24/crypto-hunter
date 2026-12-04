@@ -1239,3 +1239,114 @@ grid-template-columns:1fr;
 }
 
 }
+
+/* =====================
+SECURITY SCANNER
+===================== */
+
+
+.security-section{
+
+padding:100px 7%;
+
+}
+
+
+.security-section h2{
+
+text-align:center;
+
+font-size:42px;
+
+margin-bottom:40px;
+
+}
+
+
+
+.security-grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(3,1fr);
+
+gap:20px;
+
+}
+
+
+
+.security-card{
+
+background:
+rgba(255,255,255,.05);
+
+border:
+1px solid rgba(255,255,255,.1);
+
+padding:30px;
+
+border-radius:20px;
+
+backdrop-filter:blur(20px);
+
+}
+
+
+
+.security-card h3{
+
+color:#00e5ff;
+
+font-size:26px;
+
+}
+
+
+
+.security-score{
+
+font-size:45px;
+
+font-weight:bold;
+
+color:#22c55e;
+
+margin:20px 0;
+
+}
+
+
+
+.security-card button{
+
+margin-top:20px;
+
+width:100%;
+
+padding:12px;
+
+border:none;
+
+border-radius:12px;
+
+background:#8b5cf6;
+
+color:white;
+
+font-weight:bold;
+
+}
+
+
+
+@media(max-width:900px){
+
+.security-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
