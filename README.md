@@ -1,197 +1,199 @@
 # 🚀 Crypto Hunter
 
-<p align="center">
-  <img src="./assets/banner.png" width="100%">
-</p>
-
 <h3 align="center">
 Hunt The Next Crypto Opportunity
 </h3>
 
-<p align="center">
-A Web3 intelligence platform designed to discover, analyze, and track opportunities across the blockchain ecosystem.
-</p>
-
 
 <p align="center">
 
-<img src="https://img.shields.io/badge/Web3-Platform-00E5FF">
-<img src="https://img.shields.io/badge/Blockchain-Multi%20Chain-8B5CF6">
-<img src="https://img.shields.io/badge/Status-Development-green">
+A Web3 intelligence platform to discover,
+analyze, and track crypto opportunities.
 
 </p>
 
 
 ---
 
-# 🌐 About Crypto Hunter
+# 🌐 Overview
 
-Crypto Hunter is a next-generation Web3 intelligence platform built to help users discover early crypto opportunities.
+Crypto Hunter is a Web3 analytics platform designed to help users discover emerging blockchain opportunities including:
 
-The platform combines blockchain analytics, wallet intelligence, security monitoring, and ecosystem research into one powerful dashboard.
+- Airdrops
+- Token ecosystems
+- Wallet activity
+- Whale movements
+- Security analysis
+- Project ranking
 
 
-## Mission
+The mission:
 
-> Empower crypto users with better information, faster discovery, and safer decisions.
+> Build a powerful intelligence layer for the Web3 ecosystem.
 
 
 ---
 
-# ✨ Core Features
+# ✨ Features
 
 
 ## 🎁 Airdrop Hunter
 
-Discover upcoming opportunities:
+Discover potential crypto opportunities:
 
 - Testnet campaigns
-- Point systems
-- Retroactive airdrops
 - Ecosystem rewards
-- Snapshot tracking
-
-
----
-
-## 🔎 Token Hunter
-
-Analyze emerging projects:
-
-- New token discovery
-- Ecosystem growth
-- Liquidity analysis
-- Market activity
-- Project research
+- Farming opportunities
+- Project information
 
 
 ---
 
 ## 👛 Wallet Hunter
 
-Track blockchain activity:
+Analyze wallet activity:
 
-- Wallet analysis
-- Portfolio overview
-- Airdrop eligibility
-- On-chain history
+- Multi-chain wallet tracking
+- Wallet scoring
+- Activity monitoring
+- Eligibility insights
+
+
+Supported ecosystems:
+
+- Ethereum
+- Solana
+- Base
+- BNB Chain
+- Sui
+- Monad
 
 
 ---
 
-## 🐋 Whale Tracker
+## 🔎 Token Hunter
 
-Monitor smart money:
+Explore emerging projects:
 
-- Whale movements
-- Early investors
-- VC wallets
-- Large transactions
+- Token ranking
+- Ecosystem discovery
+- Opportunity score
+- Market signals
 
 
 ---
 
 ## 🛡 Security Scanner
 
-Protect users from:
+Project safety analysis:
 
-- Scam tokens
-- Fake websites
-- Risky contracts
-- Suspicious activity
+- Contract verification
+- Risk indicators
+- Website verification
+- Community activity
 
 
 ---
 
-# 🌍 Supported Ecosystems
+## 🐋 Whale Tracker
+
+Monitor large wallet movements:
+
+- Smart money activity
+- Large transactions
+- Accumulation signals
+- Early movement detection
 
 
-| Blockchain | Status |
-|---|---|
-| Ethereum | Planned |
-| Solana | Planned |
-| BNB Chain | Planned |
-| Base | Planned |
-| Arbitrum | Planned |
-| Polygon | Planned |
-| Sui | Planned |
-| Aptos | Planned |
-| TON | Planned |
-| Monad | Planned |
+---
 
+# ⭐ CH Score™
+
+Crypto Hunter proprietary scoring system.
+
+Projects are evaluated based on:
+
+- Funding
+- Backers
+- Developer activity
+- Community growth
+- On-chain activity
+- Opportunity potential
+- Risk
+
+
+Example:
+
+Monad
+
+CH Score™
+
+98/100
+
+🔥 MUST FARM
+
+---
+
+# 🎯 Quest Manager
+
+Track Web3 activities:
+
+Example:
+
+Monad
+
+☑ Faucet
+☑ Bridge
+☐ Swap
+☐ NFT
+☑ Community
+
+Progress: 60%
 
 ---
 
 # 🏗 Architecture
 
-
-```
 Crypto Hunter
 
-        │
+Frontend
 
-        ▼
-
-Frontend Interface
-
-        │
-
-        ▼
-
-Backend Services
-
-        │
-
- ┌───────────────┐
- │ Blockchain    │
- │ Data Engine   │
- └───────────────┘
-
-        │
-
- ┌───────────────┐
- │ Analytics     │
- │ Security      │
- │ Wallet Engine │
- └───────────────┘
-
-```
-
+├── Dashboard
+├── Airdrop Hunter
+├── Wallet Hunter
+├── Token Hunter
+├── Security Scanner
+├── Whale Tracker
+├── CH Score Engine
+└── Quest Manager
 
 ---
 
-# 🧰 Technology Stack
+# 🛠 Tech Stack
 
 
-## Frontend
+Frontend:
 
-- React
-- Next.js
-- TypeScript
-- Tailwind CSS
-- Three.js
+- HTML
+- CSS
+- JavaScript
 
 
-## Backend
+Web3 Concepts:
 
-- Node.js
-- Python
-- PostgreSQL
-
-
-## Blockchain
-
-- Ethers.js
-- Viem
-- Solana Web3.js
-- Wallet Adapter
+- Multi-chain ecosystem
+- Wallet analysis
+- On-chain analytics
+- Crypto research
 
 
-## Infrastructure
+Future:
 
-- GitHub
-- Cloud Deployment
-- API Services
+- React / Next.js
+- Blockchain APIs
+- Database
+- Authentication
+- Real-time notification
 
 
 ---
@@ -199,74 +201,56 @@ Backend Services
 # 🗺 Roadmap
 
 
-## Phase 1 — Foundation
+## Phase 1
 
-- [x] Project initialization
-- [ ] Premium landing page
-- [ ] Dashboard UI
-- [ ] Crypto database
+✅ Premium Web3 Interface
 
+✅ Dashboard
 
----
-
-## Phase 2 — Intelligence
-
-- [ ] Airdrop tracker
-- [ ] Wallet analysis
-- [ ] Token scanner
-- [ ] Risk scoring
+✅ Core Modules
 
 
----
+## Phase 2
 
-## Phase 3 — Advanced
+⬜ Blockchain API Integration
 
-- [ ] Whale tracker
-- [ ] Security engine
-- [ ] Real-time alerts
-- [ ] Telegram integration
+⬜ Real-time Data
+
+⬜ Wallet Connection
+
+⬜ User Dashboard
 
 
----
+## Phase 3
 
-## Phase 4 — Platform
+⬜ Mobile Application
 
-- [ ] User accounts
-- [ ] Premium features
-- [ ] API access
-- [ ] Mobile application
+⬜ Public API
+
+⬜ Enterprise Analytics
+
 
 
 ---
 
-# 📊 Project Vision
+# 🎯 Vision
 
-
-Crypto Hunter aims to become a complete Web3 intelligence platform that helps users navigate the rapidly evolving crypto ecosystem.
-
-
----
-
-# 🤝 Contribution
-
-Contributions, suggestions, and ideas are welcome.
-
-Together we build the future of Web3.
+Crypto Hunter aims to become a Web3 intelligence platform that helps users discover, analyze, and understand the rapidly evolving blockchain ecosystem.
 
 
 ---
 
-# ⚠️ Disclaimer
+# 👨‍💻 Builder
 
-Crypto Hunter provides information and analytics tools.
+Created by:
 
-Users are responsible for their own research and investment decisions.
+**Ahmad Ilham Fachrudin**
+
+Web3 Builder | Crypto Research | AI & Automation
 
 
 ---
 
-<p align="center">
+# ⭐ Support
 
-Built with passion for Web3 🚀
-
-</p>
+If you like this project, consider giving it a star ⭐
