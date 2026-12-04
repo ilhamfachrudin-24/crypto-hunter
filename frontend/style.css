@@ -1628,3 +1628,126 @@ grid-template-columns:1fr;
 }
 
 }
+
+/* =====================
+QUEST MANAGER
+===================== */
+
+
+.quest-section{
+
+padding:100px 7%;
+
+}
+
+
+
+.quest-section h2{
+
+text-align:center;
+
+font-size:42px;
+
+margin-bottom:40px;
+
+}
+
+
+
+.quest-grid{
+
+display:grid;
+
+grid-template-columns:
+
+repeat(3,1fr);
+
+gap:20px;
+
+}
+
+
+
+.quest-card{
+
+background:
+
+rgba(255,255,255,.05);
+
+border:
+
+1px solid rgba(255,255,255,.1);
+
+padding:30px;
+
+border-radius:25px;
+
+backdrop-filter:blur(20px);
+
+}
+
+
+
+.quest-card h3{
+
+font-size:28px;
+
+color:#00e5ff;
+
+}
+
+
+
+.progress{
+
+font-size:40px;
+
+font-weight:bold;
+
+color:#22c55e;
+
+margin:20px 0;
+
+}
+
+
+
+.task{
+
+padding:10px 0;
+
+color:#cbd5e1;
+
+}
+
+
+
+.quest-card button{
+
+margin-top:20px;
+
+width:100%;
+
+padding:12px;
+
+border-radius:12px;
+
+border:none;
+
+background:#00e5ff;
+
+font-weight:bold;
+
+}
+
+
+
+@media(max-width:900px){
+
+.quest-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
